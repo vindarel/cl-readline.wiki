@@ -2,10 +2,15 @@ Welcome to the cl-readline wiki!
 
 Example projects using cl-readline:
 
+- [duologue](https://github.com/mmontone/duologue) - High level user interaction library for Common Lisp.
 - [cl-repl](https://github.com/koji-kojiro/cl-repl) - a CL Ipython-like REPL.
 - [cl-torrents](https://github.com/vindarel/cl-torrents)
+- [lispchat](https://github.com/ryukinix/lisp-chat) - An experimental minimal chat written in Common Lisp http://lerax.me/lisp-chat.
 - [replic](https://github.com/vindarel/replic/) - a library to help build readline REPLs. Used by: [cl-bookshops](https://github.com/vindarel/cl-bookshops).
+- [sbcli](https://github.com/hellerve/sbcli) - a nicer SBCL repl than `rlwrap sbcl`. See also cl-repl.
 - [shtookovina](https://github.com/mrkkrp/shtookovina) (by the cl-readline author) - a program to help learn natural languages. (deprecated)
+
+and more: [github search](https://github.com/search?p=1&q=cl-readline&type=Code).
 
 Don't hesitate to add yours.
 
