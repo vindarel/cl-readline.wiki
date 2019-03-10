@@ -4,7 +4,7 @@ Example projects using cl-readline:
 
 - [duologue](https://github.com/mmontone/duologue) - High level user interaction library for Common Lisp.
 - [cl-repl](https://github.com/koji-kojiro/cl-repl) - a CL Ipython-like REPL.
-- [cl-torrents](https://github.com/vindarel/cl-torrents)
+- [cl-torrents](https://github.com/vindarel/cl-torrents) - search torrents on popular trackers. 
 - [lispchat](https://github.com/ryukinix/lisp-chat) - An experimental minimal chat written in Common Lisp http://lerax.me/lisp-chat.
 - [replic](https://github.com/vindarel/replic/) - a library to help build readline REPLs. Used by: cl-torrents and [cl-bookshops](https://github.com/vindarel/cl-bookshops).
 - [sbcli](https://github.com/hellerve/sbcli) - a nicer SBCL repl than `rlwrap sbcl`. See also cl-repl.
